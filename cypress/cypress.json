@@ -1,0 +1,4 @@
+{
+    "baseUrl": "https://automationexercise.com/login",
+    "pageLoadTimeout": 1200000
+}
